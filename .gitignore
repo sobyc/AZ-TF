@@ -1,0 +1,53 @@
+# Local files
+*.tfstate
+*.tfstate.*
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.tar.gz
+
+*.tfstate*
+*.terraform*
+*.tfvars*
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.tfvars
+.terraformrc
+terraform.rc
+crash.log
+override.tf
+*_override.tf
+override.tf.jason
+*_override.tf.jason
+*.terraform*
+*/.terraform/
+provider.tf
